@@ -1,0 +1,17 @@
+
+site_name: Keza Portfolio
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: black
+      accent: pink
+
+nav:
+  - Home: index.md
+  - About Me: about.md
+  - Skills: skills.md
+  - Projects: projects.md
+  - Activities: activities.md
+  - Contact: contact.md
